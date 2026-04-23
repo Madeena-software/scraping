@@ -1,0 +1,890 @@
+{
+  "generatedAt": "2026-04-23T08:01:55.091Z",
+  "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/viewform",
+  "title": "Pengembangan Pasar Alat Kesehatan BPPT (Direct Digital Radiography (DDR))",
+  "introText": "Kami dari Balai Inkubator Teknologi BPPT ingin melakukan uji penerimaan pasar terhadap salah satu alat kesehatan hasil invensi BPPT dan PT Madeena Karya Indonesia , yaitu Direct Digital Radiography (DDR).\n\nDirect Digital Radiography (DDR) adalah sebuah bentuk pencitraan sinarX, dimana sensor-sensor sinar-X digital digunakan menggantikan film fotografi konvensional dan processing kimiawi digantikan dengan sistem komputer yang terhubung dengan monitor atau laser printer. \n\nAnda diminta untuk meluangkan waktu 5-10 menit dalam pengisian kuisioner ini. Data tersebut akan kami gunakan sebagai bahan pengembangan produk untuk membantu Pemerintah dalam penanganan pandemi Covid-19 di Indonesia\nPartisipasi Anda sangat kami hargai dan kami harap dapat bermanfaat bagi masyarakat Indonesia kedepan\n\nTerima kasih atas waktu yang anda berikan dalam pengisian kuisioner ini.\n\n*Disclaimer: Seluruh informasi data yang diberikan akan dirahasiakan dan hanya digunakan untuk kepentingan penelitian.\n",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": null,
+      "description": null,
+      "items": [
+        {
+          "id": 2116281469,
+          "title": "Identitas Responden",
+          "description": null,
+          "rawType": 2,
+          "kind": "question",
+          "questionType": "multiple_choice",
+          "required": true,
+          "options": [
+            {
+              "label": "Rumah Sakit Tipe A",
+              "isOther": false
+            },
+            {
+              "label": "Rumah Sakit Tipe B",
+              "isOther": false
+            },
+            {
+              "label": "Rumah Sakit Tipe C",
+              "isOther": false
+            },
+            {
+              "label": "Rumah Sakit Tipe D",
+              "isOther": false
+            },
+            {
+              "label": "Puskesmas",
+              "isOther": false
+            },
+            {
+              "label": "Klinik Kesehatan",
+              "isOther": false
+            },
+            {
+              "label": "",
+              "isOther": true
+            }
+          ],
+          "hasOtherOption": true
+        },
+        {
+          "id": 809830762,
+          "title": "Nama Instansi/Lembaga/Industri",
+          "description": null,
+          "rawType": 0,
+          "kind": "question",
+          "questionType": "short_text",
+          "required": true,
+          "validation": [
+            [
+              2,
+              100,
+              [
+                ""
+              ]
+            ]
+          ]
+        },
+        {
+          "id": 1163643653,
+          "title": "Nama Responden",
+          "description": null,
+          "rawType": 0,
+          "kind": "question",
+          "questionType": "short_text",
+          "required": true,
+          "validation": [
+            [
+              2,
+              100,
+              [
+                ""
+              ]
+            ]
+          ]
+        },
+        {
+          "id": 1062068893,
+          "title": "Profesi Responden",
+          "description": null,
+          "rawType": 2,
+          "kind": "question",
+          "questionType": "multiple_choice",
+          "required": true,
+          "options": [
+            {
+              "label": "Dokter Umum",
+              "isOther": false
+            },
+            {
+              "label": "Dokter Spesialis Radiologi",
+              "isOther": false
+            },
+            {
+              "label": "Manajemen RS",
+              "isOther": false
+            },
+            {
+              "label": "",
+              "isOther": true
+            }
+          ],
+          "hasOtherOption": true
+        },
+        {
+          "id": 130420355,
+          "title": "Lokasi Responden",
+          "description": null,
+          "rawType": 3,
+          "kind": "question",
+          "questionType": "dropdown",
+          "required": true,
+          "options": [
+            {
+              "label": "Aceh",
+              "isOther": false
+            },
+            {
+              "label": "Sumatera Utara",
+              "isOther": false
+            },
+            {
+              "label": "Sumatera Barat",
+              "isOther": false
+            },
+            {
+              "label": "Riau",
+              "isOther": false
+            },
+            {
+              "label": "Kepulauan Riau",
+              "isOther": false
+            },
+            {
+              "label": "Jambi",
+              "isOther": false
+            },
+            {
+              "label": "Sumatera Selatan",
+              "isOther": false
+            },
+            {
+              "label": "Kepulauan Bangka Belitung",
+              "isOther": false
+            },
+            {
+              "label": "Bengkulu",
+              "isOther": false
+            },
+            {
+              "label": "Lampung",
+              "isOther": false
+            },
+            {
+              "label": "DKI Jakarta",
+              "isOther": false
+            },
+            {
+              "label": "Banten",
+              "isOther": false
+            },
+            {
+              "label": "Jawa Barat",
+              "isOther": false
+            },
+            {
+              "label": "Jawa Tengah",
+              "isOther": false
+            },
+            {
+              "label": "DI Yogyakarta",
+              "isOther": false
+            },
+            {
+              "label": "Jawa Timur",
+              "isOther": false
+            },
+            {
+              "label": "Bali",
+              "isOther": false
+            },
+            {
+              "label": "Nusa Tenggara Barat",
+              "isOther": false
+            },
+            {
+              "label": "Nusa Tenggara Timur",
+              "isOther": false
+            },
+            {
+              "label": "Kalimantan Barat",
+              "isOther": false
+            },
+            {
+              "label": "Kalimantan Tengah",
+              "isOther": false
+            },
+            {
+              "label": "Kalimantan Selatan",
+              "isOther": false
+            },
+            {
+              "label": "Kalimantan Timur",
+              "isOther": false
+            },
+            {
+              "label": "Kalimantan Utara",
+              "isOther": false
+            },
+            {
+              "label": "Sulawesi Utara",
+              "isOther": false
+            },
+            {
+              "label": "Gorontalo",
+              "isOther": false
+            },
+            {
+              "label": "Sulawesi Tengah",
+              "isOther": false
+            },
+            {
+              "label": "Sulawesi Barat",
+              "isOther": false
+            },
+            {
+              "label": "Sulawesi Selatan",
+              "isOther": false
+            },
+            {
+              "label": "Sulawesi Tenggara",
+              "isOther": false
+            },
+            {
+              "label": "Maluku",
+              "isOther": false
+            },
+            {
+              "label": "Maluku Utara",
+              "isOther": false
+            },
+            {
+              "label": "Papua Barat",
+              "isOther": false
+            },
+            {
+              "label": "Papua",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 638543428,
+          "title": "Nomor Telepon",
+          "description": null,
+          "rawType": 0,
+          "kind": "question",
+          "questionType": "short_text",
+          "required": true,
+          "validation": [
+            [
+              1,
+              2,
+              [
+                "11"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": 1758443223,
+          "title": "Alamat Email",
+          "description": null,
+          "rawType": 0,
+          "kind": "question",
+          "questionType": "short_text",
+          "required": true,
+          "validation": [
+            [
+              2,
+              102
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "Konsep Produk",
+      "description": "Pada tahap pertama ini, anda diminta untuk menilai konsep produk direct digital radiography yang sedang kami kembangkan.",
+      "items": [
+        {
+          "id": 944084895,
+          "title": "Direct Digital Radiography (DDR) Madeena",
+          "description": "DDR Madeena ini merupakan alat radiografi yang memakai teknologi Radiografi Sinar-x Fluoresens Digital (RSFD). \n\nMendukung kinerja komputer, kamera digital dan coding telah sangat maju saat ini, DDR Madeena ini memiliki kinerja yang lebih cepat, real time dan bisa diakses dokter tanpa harus di lokasi radiologi (online). \n\nSedangkan jika dibandingkan dengan Radiografi Flat Detektor (RFD) yang memiliki kinerja digital dengan kualitas sama, harga DDR Madeena jauh lebih murah dan mendekati harga alat radiografi konvensional.\n\n DDR Madeena ini juga memiliki paparan radiasi yang cukup rendah mencapai 1/100 dari nilai ambang batas yang ditetapkan Bapeten. Produk ini juga hanya menggunakan 1 fase sehingga daya listrik yang digunakan cukup rendah.",
+          "rawType": 6,
+          "kind": "content_block"
+        },
+        {
+          "id": 2075295779,
+          "title": "Menurut anda, seberapa sesuai konsep kami dengan kebutuhan anda?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Sesuai Sama Sekali",
+            "rightLabel": "Sangat Sesuai"
+          }
+        },
+        {
+          "id": 1731879262,
+          "title": "Mengapa Anda menganggap konsep produk kami ini sesuai/tidak sesuai?",
+          "description": null,
+          "rawType": 1,
+          "kind": "question",
+          "questionType": "paragraph",
+          "required": true,
+          "validation": null
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "Desain Produk ",
+      "description": "Pada tahap ini, anda diminta untuk menilai desain produk yang kami kembangkan.",
+      "items": [
+        {
+          "id": 1662355887,
+          "title": "Desain Produk untuk Thorax Imaging dan General Check Up",
+          "description": null,
+          "rawType": 11,
+          "kind": "image",
+          "imageId": "1ia-NLq4VH7HurrUzI9WoyGW892I_f9xaPsG4hk79om_AO5k",
+          "imageUrl": "https://lh3.googleusercontent.com/d/1ia-NLq4VH7HurrUzI9WoyGW892I_f9xaPsG4hk79om_AO5k",
+          "width": 479,
+          "height": 624,
+          "downloadedFile": "images/image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png",
+          "contentType": "image/png",
+          "downloadMode": "page-screenshot"
+        },
+        {
+          "id": 340036388,
+          "title": "Menurut anda, seberapa sesuai desain produk kami dengan kebutuhan anda?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Sesuai Sama Sekali",
+            "rightLabel": "Sangat Sesuai"
+          }
+        },
+        {
+          "id": 1669005634,
+          "title": "Mengapa Anda menganggap desain produk kami ini sesuai/tidak sesuai?",
+          "description": null,
+          "rawType": 1,
+          "kind": "question",
+          "questionType": "paragraph",
+          "required": true,
+          "validation": null
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "Protoype Produk ",
+      "description": "Pada tahap ini, anda diminta untuk menilai prorotype produk yang kami kembangkan.",
+      "items": [
+        {
+          "id": 1449003803,
+          "title": "Foto Prototype Produk",
+          "description": null,
+          "rawType": 11,
+          "kind": "image",
+          "imageId": "148HM69ICYidDtlal7qsRYglopbe-qAy7jp1TyVB7uhK5zzc",
+          "imageUrl": "https://lh3.googleusercontent.com/d/148HM69ICYidDtlal7qsRYglopbe-qAy7jp1TyVB7uhK5zzc",
+          "width": 550,
+          "height": 453,
+          "downloadedFile": "images/image-02-foto-prototype-produk.png",
+          "contentType": "image/png",
+          "downloadMode": "page-screenshot"
+        },
+        {
+          "id": 287132966,
+          "title": "Menurut anda, seberapa sesuai prototype produk kami dengan kebutuhan anda?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Sesuai Sama Sekali",
+            "rightLabel": "Sangat Sesuai"
+          }
+        },
+        {
+          "id": 669373449,
+          "title": "Mengapa Anda menganggap prototype produk kami ini sesuai/tidak sesuai?",
+          "description": null,
+          "rawType": 1,
+          "kind": "question",
+          "questionType": "paragraph",
+          "required": true,
+          "validation": null
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "Cara Kerja Produk",
+      "description": "Pada tahap ini, anda diminta untuk menilai cara kerja produk yang kami kembangkan melalui video.",
+      "items": [
+        {
+          "id": 1325618520,
+          "title": "Menurut anda, seberapa sesuai cara kerja produk kami dengan kebutuhan anda?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Sesuai Sama Sekali",
+            "rightLabel": "Sangat Sesuai"
+          }
+        },
+        {
+          "id": 969375717,
+          "title": "Mengapa Anda menganggap cara kerja produk kami ini sesuai/tidak sesuai?",
+          "description": null,
+          "rawType": 1,
+          "kind": "question",
+          "questionType": "paragraph",
+          "required": true,
+          "validation": null
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "Kelayakan Produk",
+      "description": "Pada tahap ini, kami akan menanyakan pendapat anda terkait asumsi kami sebagai founder dan inventor dari produk DDR ini. ",
+      "items": [
+        {
+          "id": 432847565,
+          "title": "Di antara produk-produk di bawah ini, produk manakah yang sesuai dengan kebutuhan anda saat ini?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 541839192,
+          "title": "Di antara produk-produk di bawah ini, produk manakah yang anda bersedia untuk membayar?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 759933744,
+          "title": "Di antara produk-produk di bawah ini, produk manakah anda anggap masih membutuhkan pelatihan kepada pengguna di rumah sakit anda?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 1434746945,
+          "title": "Di antara produk-produk di bawah ini, produk manakah anda akan ikutkan dalam program trade in atau tukar tambah dengan produk radiografi di rumah sakit anda?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 1828090512,
+          "title": "Di antara produk-produk di bawah ini, produk manakah anda inginkan berdosis radiasi rendah di rumah sakit anda?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 226544490,
+          "title": "Di antara produk-produk di bawah ini, produk manakah anda inginkan berdaya listrik rendah di rumah sakit anda?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "DDR posisi berbaring",
+              "isOther": false
+            },
+            {
+              "label": "DDR posisi berbaring dan berdiri",
+              "isOther": false
+            },
+            {
+              "label": "DDR whole body",
+              "isOther": false
+            },
+            {
+              "label": "DDR mobile",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        }
+      ]
+    },
+    {
+      "pageNumber": 7,
+      "title": "Uji Penerimaan Pasar Alat DDR MADEENA",
+      "description": "Pada tahap ini, kami ingin menguji respons awal pelanggan terhadap produk, tingkat advokasi pelanggan dalam merekomendasikan produk kepada orang lain, dan kesediaan membeli/membayar atas inovasi produk kami.",
+      "items": [
+        {
+          "id": 537894338,
+          "title": "Informasi Produk DDR Madeena",
+          "description": null,
+          "rawType": 11,
+          "kind": "image",
+          "imageId": "1PxuNW-0RDR7zAAiiXrF9pg1a0a3g9q2MXfzvqrzOmMJZe0c",
+          "imageUrl": "https://lh3.googleusercontent.com/d/1PxuNW-0RDR7zAAiiXrF9pg1a0a3g9q2MXfzvqrzOmMJZe0c",
+          "width": 1587,
+          "height": 2245,
+          "downloadedFile": "images/image-03-informasi-produk-ddr-madeena.png",
+          "contentType": "image/png",
+          "downloadMode": "page-screenshot"
+        },
+        {
+          "id": 41474197,
+          "title": "Keunggulan Produk Inovasi",
+          "description": "DDR Madeena ini merupakan alat radiografi yang memakai teknologi Radiografi Sinar-x Fluoresens Digital (RSFD). \n\nMendukung kinerja komputer, kamera digital dan coding telah sangat maju saat ini, DDR Madeena ini memiliki kinerja yang lebih cepat, real time dan bisa diakses dokter tanpa harus di lokasi radiologi (online). \n\nSedangkan jika dibandingkan dengan Radiografi Flat Detektor (RFD) yang memiliki kinerja digital dengan kualitas sama, harga DDR Madeena jauh lebih murah dan mendekati harga alat radiografi konvensional.\n\n DDR Madeena ini juga memiliki paparan radiasi yang cukup rendah mencapai 1/100 dari nilai ambang batas yang ditetapkan Bapeten. Produk ini juga hanya menggunakan 1 fase sehingga daya listrik yang digunakan cukup rendah.",
+          "rawType": 6,
+          "kind": "content_block"
+        },
+        {
+          "id": 1845495187,
+          "title": "Seberapa menarik atau mengesankan prototype produk ini menurut anda?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Menarik Sama Sekali",
+            "rightLabel": "Sangat Menarik"
+          }
+        },
+        {
+          "id": 445745572,
+          "title": "Seberapa anda bersedia untuk merekomendasikan prototype produk inovasi ini kepada orang lain?",
+          "description": null,
+          "rawType": 5,
+          "kind": "question",
+          "questionType": "linear_scale",
+          "required": true,
+          "scale": {
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "leftLabel": "Tidak Bersedia Sama Sekali",
+            "rightLabel": "Sangat Bersedia"
+          }
+        },
+        {
+          "id": 1490602401,
+          "title": "Apakah Anda bersedia membeli produk inovasi ini sebagai pelanggan pertama ?",
+          "description": null,
+          "rawType": 2,
+          "kind": "question",
+          "questionType": "multiple_choice",
+          "required": true,
+          "options": [
+            {
+              "label": "Ya",
+              "isOther": false
+            },
+            {
+              "label": "Tidak",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 1118496509,
+          "title": "Mengapa anda bersedia membeli/tidak membeli produk inovasi ini sebagai pelanggan pertama?",
+          "description": null,
+          "rawType": 1,
+          "kind": "question",
+          "questionType": "paragraph",
+          "required": true,
+          "validation": null
+        },
+        {
+          "id": 326956216,
+          "title": "Pada rentang harga berapa Anda bersedia membeli produk inovasi ini?",
+          "description": null,
+          "rawType": 2,
+          "kind": "question",
+          "questionType": "multiple_choice",
+          "required": true,
+          "options": [
+            {
+              "label": "600.000.000 - 900.000.000",
+              "isOther": false
+            },
+            {
+              "label": "900.000.000 - 1.200.000.000",
+              "isOther": false
+            },
+            {
+              "label": "1.200.000.000 - 1.500.000.000",
+              "isOther": false
+            },
+            {
+              "label": "> 1.500.000.000",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        },
+        {
+          "id": 958553230,
+          "title": "Darimana Anda bersedia mendapatkan produk inovasi ini?",
+          "description": null,
+          "rawType": 4,
+          "kind": "question",
+          "questionType": "checkboxes",
+          "required": true,
+          "options": [
+            {
+              "label": "E-Katalog",
+              "isOther": false
+            },
+            {
+              "label": "Distributor Alat Kesehatan Terpercaya",
+              "isOther": false
+            },
+            {
+              "label": "Seminar",
+              "isOther": false
+            },
+            {
+              "label": "Pameran",
+              "isOther": false
+            },
+            {
+              "label": "Marketplace",
+              "isOther": false
+            }
+          ],
+          "hasOtherOption": false
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "pageNumber": 3,
+      "id": 1662355887,
+      "title": "Desain Produk untuk Thorax Imaging dan General Check Up",
+      "description": null,
+      "imageId": "1ia-NLq4VH7HurrUzI9WoyGW892I_f9xaPsG4hk79om_AO5k",
+      "imageUrl": "https://lh3.googleusercontent.com/d/1ia-NLq4VH7HurrUzI9WoyGW892I_f9xaPsG4hk79om_AO5k",
+      "width": 479,
+      "height": 624,
+      "contentType": "image/png",
+      "downloadMode": "page-screenshot",
+      "fileName": "image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png",
+      "filePath": "/var/www/scraping/images/image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png"
+    },
+    {
+      "pageNumber": 4,
+      "id": 1449003803,
+      "title": "Foto Prototype Produk",
+      "description": null,
+      "imageId": "148HM69ICYidDtlal7qsRYglopbe-qAy7jp1TyVB7uhK5zzc",
+      "imageUrl": "https://lh3.googleusercontent.com/d/148HM69ICYidDtlal7qsRYglopbe-qAy7jp1TyVB7uhK5zzc",
+      "width": 550,
+      "height": 453,
+      "contentType": "image/png",
+      "downloadMode": "page-screenshot",
+      "fileName": "image-02-foto-prototype-produk.png",
+      "filePath": "/var/www/scraping/images/image-02-foto-prototype-produk.png"
+    },
+    {
+      "pageNumber": 7,
+      "id": 537894338,
+      "title": "Informasi Produk DDR Madeena",
+      "description": null,
+      "imageId": "1PxuNW-0RDR7zAAiiXrF9pg1a0a3g9q2MXfzvqrzOmMJZe0c",
+      "imageUrl": "https://lh3.googleusercontent.com/d/1PxuNW-0RDR7zAAiiXrF9pg1a0a3g9q2MXfzvqrzOmMJZe0c",
+      "width": 1587,
+      "height": 2245,
+      "contentType": "image/png",
+      "downloadMode": "page-screenshot",
+      "fileName": "image-03-informasi-produk-ddr-madeena.png",
+      "filePath": "/var/www/scraping/images/image-03-informasi-produk-ddr-madeena.png"
+    }
+  ]
+}

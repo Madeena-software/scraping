@@ -1,0 +1,151 @@
+{
+  "allRequests": [
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/viewform",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.googleapis.com/icon?family=Material+Icons+Extended",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/_/freebird/_/ss/k=freebird.v.zqrDx1_6Cpc.L.W.O/am=AAAc/d=1/rs=AMjVe6iIU9FsiPoeowEBYI_zyO2VcRgB-Q",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.googleapis.com/css?family=Google+Sans_old:400,500|Roboto_old:300,400,400i,500,700&subset=latin,vietnamese,latin-ext,cyrillic,greek,cyrillic-ext,greek-ext",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.googleapis.com/css?family=Product+Sans&subset=latin,vietnamese,latin-ext,cyrillic,greek,cyrillic-ext,greek-ext",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/_/freebird/_/js/k=freebird.v.id.RNsKOUW74Os.O/am=AAAc/d=1/rs=AMjVe6jQYGycX-iYTanP7IKIEsTdOqDSGA/m=viewer_base",
+      "method": "GET"
+    },
+    {
+      "type": "res",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+      "status": 200,
+      "ct": "image/svg+xml"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me5Q.ttf",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://ssl.gstatic.com/docs/forms/qp_sprite228.svg",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.gstatic.com/s/productsans/v20/pxiDypQkot1TnFhsFMOfGShlEA.ttf",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://fonts.gstatic.com/s/googlesans/v60/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKli.ttf",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/_/freebird/_/js/k=freebird.v.id.RNsKOUW74Os.O/am=AAAc/d=0/rs=AMjVe6jQYGycX-iYTanP7IKIEsTdOqDSGA/m=sy16,vGOnYd,IZT63,YYmHzb,vfuNJf,MpJwZc,n73qwf,sy2,ws9Tlc,cEt90b,sy7,KUM7Z,syc,syd,syb,sye,sy4,syf,syz,sy10,syx,syy,siKnQd,sy1a,sy4m,sy4z,sy19,sy1b,sy8l,sy3p,sy3q,L1AAkb,sy29,sy8k,sy2a,O6y8ed,aW3pY,sy8q,I6YDgd,T8YtQb,RyvaUb,sy4q,sy4t,sy8v,sy8u,sy4r,sy8s,OShpD,sy60,sy8x,sy8z,sy91,sy8y,sy90,sy8t,sy8w,sy92,J8mJTc,SLqN2,gkf10d,j2YlP,syh,syl,syj,syk,syp,syt,syu,sym,sy6,sys,yxTchf,sy3,sy5,xQtZb,qddgKe,syn,wR5FRb,pXdRYb,iFQyKf,sya,sy9,syg,YNjGDd,syi,syo,PrPYRd,syq,hc6Ubd,sy11,SpsfSb,dIoSBb,sy13,sy12,sy14,sy15,sy17,zbML3c,zr1jrb,EmZ2Bf,syv,syw,Uas9Hd,sy54,syb7,WO9ee,sy3r,sy3s,sy3t,sy3v,sy3w,sy3x,sy3y,A4UTCb,sybx,owcnme,KornIe,CP1oW,mzzZzc,rCcCxc,sy37,CHCSlb,sy44,sy42,sy45,sy40,sy41,sy43,pxq3x,IvDHfc,sy3g,sy3i,sy3j,sy3h,sy9b,sy98,sy99,sy9e,sy9j,sy9i,sya2,Sk9apb,V3dDOb,sy4a,sy49,sy4b,sy4c,sy4i,sy4j,sy18,sy46,sy47,sy48,sy4d,sy4e,sy4f,sy4g,sy4h,fgj8Rb,sy97,sycw,sycy,syai,syd0,syd1,syd2,syd3,Xhpexc,Q91hve,sy35,sy32,sy34,sy36,syac,syad,sy33,sy94,syae,syaf,syaa,syag,syah,sya8,mRfQQ,syd5,syd4,CFa0o,szrus,mvo1oc,sy3z,VXdfxd,sy4k,sybj,sybl,YwHGTd,ENNBBf,wPRNsd,sy21,sy5p,sy1y,sy2j,sy2l,syc0,sy1z,sy2h,sy2r,sy2s,syby,sybz,sy1x,sy28",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/_/freebird/_/js/k=freebird.v.id.RNsKOUW74Os.O/am=AAAc/d=0/rs=AMjVe6jQYGycX-iYTanP7IKIEsTdOqDSGA/m=sy2f,sy2w,sy2q,sy2t,sy2u,sy5n,syc2,sydr,sydz,sye0,fmklff,QvB8bb,bCfhJc,N5Lqpc,sy8p,u9ZRK,pItcJd,yZuGp,sy2c,qTnoBf,NJ1rfe,sydw,sydy,gJzDyc,eFy6Rc,sy3f,sy6r,sy9a,sy9m,sy9p,sya6,syb1,sy9c,sy9h,syax,syaz,syb2,sy6k,sya7,syar,syb6,p2tbsc,nV4ih,syb5,LxALBf,sy1c,m9oV,sy1f,sy3u,sy1r,sy22,RAnnUd,i5dxUd,sy1l,i5H9N,sy83,syc5,etBPYb,SU9Rsf,sy1e,sy1h,sy1p,sy84,syc6,sy4x,PHUIyb,qNG0Fc,syc7,syc8,syc9,sycb,sy6l,sy1d,syc3,ywOR5c,sycd,sych,EcW08c,wg1P6b,syca,sycc,syce,sycf,sycg,t8tqF,SM1lmd,syck,sycl,sybd,sybg,sycj,sycm,vofJp,QwQO1b,sya5,syau,sy6e,sy9g,syat,syay,syb0,syas,sy9d,syaq,QMSdQb,X16vkb,WdhPgc,Vnjw0c,sy4n,sy4o,sy4l,sy4p,Ibqgte,ok0nye,Hzqecd,Vp87Bf,JCrucd,DhgO0d,oZECf,sy3a,akEJMc,sy3b,sy3c,zG2TEe,sycz,fvFQfe,CNqcN,sbHRWb,syd6,TOfxwf,sydb,sy20,sy8m,sy8o,syak,syal,syao,sydc,syda,sydg,sydi,sye6,sye7,A2m8uc,sye1,sye2,sy1m,sy1n,sydt,sye3,sy55,sycp,sye4,sye5,cNHZjb,sy3d,sy3e,sy3n,lzHmAf,sy3k,sy3l,sy3m,sy3o,jjSbr,syd7,yUS4Lc,KOZzeb,KFVhZe,sy63,sy9t,syaw,xKXrob,sy62,sy64,sy6y,sy7y,sy9n,sy9u,syan,syav,DPwS9e,sydk,sydl,sydo,sydj,sydn,syaj,sydm,riEgMd,sydu,lSvzH,D8e5bc,j0HcBf,sydp,oCiKKc,liFoG,sycx,syd8,sydd,sydf,sydh,syde,RGrRJf,OkF2xb,sy9o,xmYr4,UmOCme,ID6c7,sye8,rmdjlf",
+      "method": "GET"
+    },
+    {
+      "type": "res",
+      "url": "https://ssl.gstatic.com/docs/forms/qp_sprite228.svg",
+      "status": 200,
+      "ct": "image/svg+xml"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/feedback/js/help/prod/service/lazy.min.js",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://www.gstatic.com/_/freebird/_/js/k=freebird.v.id.RNsKOUW74Os.O/am=AAAc/d=0/rs=AMjVe6jQYGycX-iYTanP7IKIEsTdOqDSGA/m=syd9,sWGJ4b,uu7UOe,syc4,soHxf",
+      "method": "GET"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/naLogImpressions",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/naLogImpressions",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/naLogImpressions",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://play.google.com/log?format=json&hasfast=true&authuser=0",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    },
+    {
+      "type": "req",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/logwarnings?warning=Navigation%3A%20invalid%20response&metric=CLIENT_VALIDATION_FAILED",
+      "method": "POST"
+    }
+  ]
+}
