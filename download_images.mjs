@@ -5,10 +5,10 @@
  * by their data-params question IDs and handling the custom dropdown.
  */
 
-import { chromium } from 'playwright';
-import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright';
 
 const __dirname  = path.dirname(fileURLToPath(import.meta.url));
 const IMAGES_DIR = path.join(__dirname, 'images');
@@ -21,8 +21,6 @@ const IMAGE_PAGES = {
   7: { imageId: '1PxuNW-0RDR7zAAiiXrF9pg1a0a3g9q2MXfzvqrzOmMJZe0c', base: 'image-03-informasi-produk-ddr-madeena' },
 };
 
-const capturedImages = new Map();
-
 // ── Fill a text input inside the question that has a specific question ID ──────
 async function fillByQuestionId(page, questionId, value) {
   const container = page.locator(`[data-params*="${questionId}"]`).first();
@@ -30,7 +28,7 @@ async function fillByQuestionId(page, questionId, value) {
     console.log(`    ⚠ Question ID ${questionId} not found`);
     return false;
   }
-  const inp = container.locator('input[type="text"], input[type="email"], input[type="number"], textarea').first();
+  const inp = container.locator('input[type="text"], input[type="email"], input[type="number"], input[type="tel"], textarea').first();
   if ((await inp.count()) === 0) {
     console.log(`    ⚠ No input in question ${questionId}`);
     return false;
@@ -62,30 +60,39 @@ async function selectDropdownByQuestionId(page, questionId) {
   // The dropdown trigger is a div with role="listbox" inside the container
   const trigger = container.locator('[role="listbox"]').first();
   if ((await trigger.count()) === 0) return null;
-  
+
   await trigger.click({ force: true });
-  await page.waitForTimeout(800);
-  
-  // Options appear outside the container — look for visible options
+  await page.waitForTimeout(300);
+
+  // Keyboard navigation is the most reliable path for Google Forms dropdowns.
+  await trigger.press('ArrowDown').catch(() => {});
+  await page.waitForTimeout(120);
+  await trigger.press('Enter').catch(() => {});
+  await page.waitForTimeout(300);
+
+  const selected = await container.locator('[role="option"][aria-selected="true"]').first().textContent().catch(() => '');
+  const selectedText = (selected || '').trim();
+  if (selectedText && selectedText !== 'Pilih') {
+    console.log(`    Dropdown → "${selectedText}"`);
+    return selectedText;
+  }
+
+  // Fallback: click the first visible non-placeholder option.
   const options = page.locator('[role="option"]');
   const count = await options.count();
   for (let i = 0; i < count; i++) {
     const opt = options.nth(i);
-    const text = (await opt.textContent() || '').trim();
+    const text = ((await opt.textContent()) || '').trim();
     const visible = await opt.isVisible().catch(() => false);
     if (visible && text && text !== 'Pilih') {
       await opt.click({ force: true });
-      await page.waitForTimeout(400);
+      await page.waitForTimeout(300);
       console.log(`    Dropdown → "${text}"`);
       return text;
     }
   }
-  // Keyboard shortcut as fallback
-  await trigger.press('ArrowDown');
-  await page.waitForTimeout(200);
-  await trigger.press('Enter');
-  await page.waitForTimeout(400);
-  return 'keyboard';
+
+  return null;
 }
 
 async function fillPage1(page) {
@@ -217,24 +224,45 @@ async function clickNext(page) {
   return true;
 }
 
-// ── Identify the "current" page section and take an intelligent screenshot ────
-async function takePageScreenshot(page, formPage, outPath) {
-  // Strategy: find all visible question items and scroll to the topmost one,
-  // then take viewport screenshot
-  await page.evaluate(() => {
-    // Find the FIRST visible short-answer or scale or checkbox group
-    const items = Array.from(document.querySelectorAll('[data-params]'));
-    // filter to those with height > 0 (visible)
-    const visible = items.filter(el => el.offsetHeight > 0 && el.getBoundingClientRect().top > -200);
-    if (visible.length > 0) {
-      visible[0].scrollIntoView({ behavior: 'instant', block: 'start' });
-    }
-  }).catch(() => {});
-  await page.waitForTimeout(800);
-  await page.screenshot({ path: outPath, fullPage: false });
+async function downloadImageFromElement(page, filePath) {
+  const candidate = page.locator('img[src*="googleusercontent.com"]').first();
+  if ((await candidate.count()) === 0) {
+    return false;
+  }
+
+  const imageUrl = await candidate.evaluate((element) => element.currentSrc || element.src || '').catch(() => '');
+  if (!imageUrl) {
+    return false;
+  }
+
+  const response = await fetch(imageUrl, {
+    headers: {
+      'user-agent': 'Mozilla/5.0',
+      accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
+    },
+    redirect: 'follow',
+  });
+
+  if (!response.ok) {
+    return false;
+  }
+
+  const contentType = (response.headers.get('content-type') || '').toLowerCase();
+  if (!contentType.startsWith('image/')) {
+    return false;
+  }
+
+  const buffer = Buffer.from(await response.arrayBuffer());
+  if (!buffer.length) {
+    return false;
+  }
+
+  await writeFile(filePath, buffer);
+  return contentType;
 }
 
 async function main() {
+  await rm(IMAGES_DIR, { recursive: true, force: true });
   await mkdir(IMAGES_DIR, { recursive: true });
 
   const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] });
@@ -243,41 +271,32 @@ async function main() {
     viewport:  { width: 1280, height: 900 },
   });
 
-  context.on('response', async (resp) => {
-    try {
-      const url = resp.url();
-      const ct  = (resp.headers()['content-type'] || '').toLowerCase();
-      if (!ct.startsWith('image/') || ct.includes('svg')) return;
-      for (const [, info] of Object.entries(IMAGE_PAGES)) {
-        if (!capturedImages.has(info.imageId) && url.includes(info.imageId)) {
-          const buf = await resp.body().catch(() => null);
-          if (buf && buf.length > 5000) {
-            capturedImages.set(info.imageId, { buf, ct });
-            console.log(`  📷 Intercepted ${info.imageId.slice(0, 20)} (${buf.length}b)`);
-          }
-        }
-      }
-    } catch { /* ignore */ }
-  });
-
   const page = await context.newPage();
   console.log('📋 Loading form…');
   await page.goto(FORM_URL, { waitUntil: 'networkidle', timeout: 30000 });
   await page.waitForTimeout(2000);
 
-  const pageScreenshots = {};
+  const results = new Map();
 
   for (let formPage = 1; formPage <= 7; formPage++) {
     console.log(`\n📄 Form Page ${formPage}`);
     await page.waitForTimeout(1000);
 
-    // Screenshot of current state
-    const ssPath = path.join(IMAGES_DIR, `page-${formPage}-screenshot.png`);
-    await takePageScreenshot(page, formPage, ssPath);
-    // Also full-page
-    await page.screenshot({ path: path.join(IMAGES_DIR, `page-${formPage}-full.png`), fullPage: true });
-    pageScreenshots[formPage] = ssPath;
-    console.log(`  📸 page-${formPage}-screenshot.png`);
+    const imgInfo = IMAGE_PAGES[formPage];
+    if (imgInfo) {
+      const fileName = `${imgInfo.base}.png`;
+      const filePath = path.join(IMAGES_DIR, fileName);
+      const fetchedContentType = await downloadImageFromElement(page, filePath);
+      if (fetchedContentType) {
+        console.log(`  🖼️ ${fileName}`);
+        results.set(imgInfo.imageId, { fileName, contentType: fetchedContentType, downloadMode: 'direct-fetch' });
+      } else {
+        const fallbackPath = path.join(IMAGES_DIR, `page-${formPage}-full.png`);
+        await page.screenshot({ path: fallbackPath, fullPage: true });
+        console.log(`  📸 page-${formPage}-full.png`);
+        results.set(imgInfo.imageId, { fileName: path.basename(fallbackPath), contentType: 'image/png', downloadMode: 'page-screenshot' });
+      }
+    }
 
     if (formPage === 7) {
       console.log('  ✓ Final page reached.');
@@ -306,31 +325,6 @@ async function main() {
   }
 
   await browser.close();
-
-  // ── Save image files ─────────────────────────────────────────────────────────
-  const results = new Map();
-  for (const [fpStr, imgInfo] of Object.entries(IMAGE_PAGES)) {
-    const fp = parseInt(fpStr, 10);
-    if (capturedImages.has(imgInfo.imageId)) {
-      const { buf, ct } = capturedImages.get(imgInfo.imageId);
-      const ext = ct.includes('png') ? 'png' : ct.includes('webp') ? 'webp' : 'jpg';
-      const fileName = `${imgInfo.base}.${ext}`;
-      await writeFile(path.join(IMAGES_DIR, fileName), buf);
-      console.log(`✓ Page ${fp}: intercepted → ${fileName}`);
-      results.set(imgInfo.imageId, { fileName, contentType: ct, downloadMode: 'intercepted' });
-      continue;
-    }
-    // Fallback to full-page screenshot
-    const buf = await readFile(path.join(IMAGES_DIR, `page-${fp}-full.png`)).catch(() => null);
-    if (buf) {
-      const fileName = `${imgInfo.base}.png`;
-      await writeFile(path.join(IMAGES_DIR, fileName), buf);
-      console.log(`✓ Page ${fp}: page screenshot → ${fileName}`);
-      results.set(imgInfo.imageId, { fileName, contentType: 'image/png', downloadMode: 'page-screenshot' });
-    } else {
-      results.set(imgInfo.imageId, null);
-    }
-  }
 
   // Update JSON
   const data = JSON.parse(await readFile(JSON_PATH, 'utf8'));

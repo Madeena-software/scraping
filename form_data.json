@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-23T08:01:55.091Z",
+  "generatedAt": "2026-04-23T08:42:36.339Z",
   "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdMBNBu1PGjGFsLjg_3Yu23_ei1dPY9yzsoStGMyZ6U1OKVOw/viewform",
   "title": "Pengembangan Pasar Alat Kesehatan BPPT (Direct Digital Radiography (DDR))",
   "introText": "Kami dari Balai Inkubator Teknologi BPPT ingin melakukan uji penerimaan pasar terhadap salah satu alat kesehatan hasil invensi BPPT dan PT Madeena Karya Indonesia , yaitu Direct Digital Radiography (DDR).\n\nDirect Digital Radiography (DDR) adalah sebuah bentuk pencitraan sinarX, dimana sensor-sensor sinar-X digital digunakan menggantikan film fotografi konvensional dan processing kimiawi digantikan dengan sistem komputer yang terhubung dengan monitor atau laser printer. \n\nAnda diminta untuk meluangkan waktu 5-10 menit dalam pengisian kuisioner ini. Data tersebut akan kami gunakan sebagai bahan pengembangan produk untuk membantu Pemerintah dalam penanganan pandemi Covid-19 di Indonesia\nPartisipasi Anda sangat kami hargai dan kami harap dapat bermanfaat bagi masyarakat Indonesia kedepan\n\nTerima kasih atas waktu yang anda berikan dalam pengisian kuisioner ini.\n\n*Disclaimer: Seluruh informasi data yang diberikan akan dirahasiakan dan hanya digunakan untuk kepentingan penelitian.\n",
@@ -362,7 +362,7 @@
           "height": 624,
           "downloadedFile": "images/image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png",
           "contentType": "image/png",
-          "downloadMode": "page-screenshot"
+          "downloadMode": "direct-fetch"
         },
         {
           "id": 340036388,
@@ -418,7 +418,7 @@
           "height": 453,
           "downloadedFile": "images/image-02-foto-prototype-produk.png",
           "contentType": "image/png",
-          "downloadMode": "page-screenshot"
+          "downloadMode": "direct-fetch"
         },
         {
           "id": 287132966,
@@ -691,7 +691,7 @@
           "height": 2245,
           "downloadedFile": "images/image-03-informasi-produk-ddr-madeena.png",
           "contentType": "image/png",
-          "downloadMode": "page-screenshot"
+          "downloadMode": "direct-fetch"
         },
         {
           "id": 41474197,
@@ -854,7 +854,7 @@
       "width": 479,
       "height": 624,
       "contentType": "image/png",
-      "downloadMode": "page-screenshot",
+      "downloadMode": "direct-fetch",
       "fileName": "image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png",
       "filePath": "/var/www/scraping/images/image-01-desain-produk-untuk-thorax-imaging-dan-general-check-up.png"
     },
@@ -868,7 +868,7 @@
       "width": 550,
       "height": 453,
       "contentType": "image/png",
-      "downloadMode": "page-screenshot",
+      "downloadMode": "direct-fetch",
       "fileName": "image-02-foto-prototype-produk.png",
       "filePath": "/var/www/scraping/images/image-02-foto-prototype-produk.png"
     },
@@ -882,7 +882,7 @@
       "width": 1587,
       "height": 2245,
       "contentType": "image/png",
-      "downloadMode": "page-screenshot",
+      "downloadMode": "direct-fetch",
       "fileName": "image-03-informasi-produk-ddr-madeena.png",
       "filePath": "/var/www/scraping/images/image-03-informasi-produk-ddr-madeena.png"
     }

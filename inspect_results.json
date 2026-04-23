@@ -36,12 +36,6 @@
       "method": "GET"
     },
     {
-      "type": "res",
-      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
-      "status": 200,
-      "ct": "image/svg+xml"
-    },
-    {
       "type": "req",
       "url": "https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me5Q.ttf",
       "method": "GET"
@@ -53,13 +47,19 @@
     },
     {
       "type": "req",
-      "url": "https://fonts.gstatic.com/s/productsans/v20/pxiDypQkot1TnFhsFMOfGShlEA.ttf",
+      "url": "https://fonts.gstatic.com/s/googlesans/v60/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKli.ttf",
       "method": "GET"
     },
     {
       "type": "req",
-      "url": "https://fonts.gstatic.com/s/googlesans/v60/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKli.ttf",
+      "url": "https://fonts.gstatic.com/s/productsans/v20/pxiDypQkot1TnFhsFMOfGShlEA.ttf",
       "method": "GET"
+    },
+    {
+      "type": "res",
+      "url": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+      "status": 200,
+      "ct": "image/svg+xml"
     },
     {
       "type": "req",
