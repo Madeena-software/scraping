@@ -70,11 +70,11 @@ async function clickVisibleButton(page, names) {
 }
 
 async function openBlankForm(page) {
-  await page.goto(FORMS_HOME_URL, { waitUntil: 'networkidle', timeout: 60000 });
+  await page.goto(FORMS_HOME_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
 
   if (isGoogleSignInUrl(page.url())) {
     await waitForGoogleForms(page);
-    await page.goto(FORMS_HOME_URL, { waitUntil: 'networkidle', timeout: 60000 });
+    await page.goto(FORMS_HOME_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
   }
 
   const initialPages = page.context().pages().length;
@@ -373,18 +373,44 @@ async function addImageItem(page, item) {
     throw new Error(`Missing local image path for ${item.title || item.imageId}`);
   }
   const chooserPromise = page.waitForEvent('filechooser').catch(() => null);
-  const uploadButton = page.getByRole('button', { name: /Upload from computer|Upload/i }).first();
+  
+  // The picker is inside an iframe
+  const pickerFrame = page.frameLocator('iframe.picker-frame, iframe[src*="picker"]').first();
+  
+  // Try to click Upload tab if it exists
+  const uploadTab = pickerFrame.getByRole('tab', { name: /Upload/i });
+  if (await uploadTab.count().catch(() => 0)) {
+    await uploadTab.click().catch(() => {});
+  }
+
+  // Find the Browse button inside the picker iframe
+  const uploadButton = pickerFrame.getByRole('button', { name: /Upload from computer|Upload|Browse/i }).first();
   if (await uploadButton.count().catch(() => 0)) {
     await uploadButton.click().catch(() => {});
+  } else {
+    console.warn("Could not find upload button in picker frame.");
   }
 
   const chooser = await chooserPromise;
   if (chooser) {
     await chooser.setFiles(filePath);
   } else {
-    const fileInput = page.locator('input[type="file"]').first();
-    if (await fileInput.count().catch(() => 0)) {
-      await fileInput.setInputFiles(filePath);
+    let inputSet = false;
+    // Look in all frames, including the likely picker iframe
+    for (const frame of page.frames()) {
+      try {
+        const fileInput = frame.locator('input[type="file"]').first();
+        if (await fileInput.count() > 0) {
+          await fileInput.setInputFiles(filePath);
+          inputSet = true;
+          break;
+        }
+      } catch (e) {
+        // Ignore cross-origin frame errors if any
+      }
+    }
+    if (!inputSet) {
+      console.warn(`Could not find file input for ${filePath}`);
     }
   }
 
@@ -477,17 +503,26 @@ async function getPreviewUrl(editor) {
 
 async function main() {
   const data = await loadFormData();
-  const browser = await chromium.launchPersistentContext(USER_DATA_DIR, {
-    headless: HEADLESS,
-    viewport: { width: 1440, height: 1200 },
-    args: ['--no-sandbox'],
-  });
-
-  const page = browser.pages()[0] || (await browser.newPage());
-  await page.goto(FORMS_HOME_URL, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
-
-  if (isGoogleSignInUrl(page.url())) {
-    await waitForGoogleForms(page);
+  
+  const cdpUrl = process.env.CDP_URL || 'http://localhost:9222';
+  console.log(`Connecting to existing browser via CDP: ${cdpUrl}...`);
+  const browser = await chromium.connectOverCDP(cdpUrl);
+  
+  const defaultContext = browser.contexts()[0];
+  
+  // Clean up any old tabs, especially stuck sign-in ones
+  let page;
+  const existingPages = defaultContext.pages();
+  for (const p of existingPages) {
+     const url = p.url();
+     if (isGoogleSignInUrl(url)) {
+         await p.close().catch(() => {});
+     } else if (!page) {
+         page = p;
+     }
+  }
+  if (!page) {
+     page = await defaultContext.newPage();
   }
 
   const editor = await openBlankForm(page);
